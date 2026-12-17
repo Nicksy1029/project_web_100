@@ -1,0 +1,446 @@
+.skills {
+  padding: 68px 0 75px;
+}
+.skills h2,
+.tasks h2,
+.expert h2 {
+  text-align: left;
+}
+.skills h2 {
+  margin-bottom: 20px;
+}
+.skills p {
+  max-width: 500px;
+  margin-bottom: 58px;
+}
+.team h2 {
+  margin-bottom: 20px;
+}
+.skills__items,
+.tasks ul,
+.team ul {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+  row-gap: 37px;
+}
+.skills__items li,
+.team li,
+.tasks li {
+  width: 50%;
+  padding: 0 15px;
+  font-size: 14px;
+}
+.symbol {
+  background: url(../images/backgrounds/icon-bg.svg) left bottom no-repeat;
+  width: 136px;
+  max-width: 100%;
+  margin-bottom: 22px;
+}
+.symbol img {
+  margin-left: auto;
+}
+.support {
+  position: relative;
+  z-index: 1;
+}
+.support__cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  counter-reset: card;
+}
+.support__cards li {
+  counter-increment: card;
+  position: relative;
+  isolation: isolate;
+  border-radius: 5px;
+  background: white;
+  box-shadow: 0 8px 55px #0001;
+  padding: 25px 25px 45px;
+  width: 100%;
+  min-height: 218px;
+  overflow-wrap: anywhere;
+}
+.support__cards li:before {
+  content: counter(card, decimal-leading-zero) ".";
+  font-size: 12px;
+  font-weight: 700;
+  color: #050c3380;
+}
+.support__cards img {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  z-index: -1;
+}
+.support h3 {
+  margin: 18px 0 12px;
+}
+.expert {
+  margin-top: -207px;
+  padding: 230px 0 0;
+  background:
+    url(../images/backgrounds/drupal-logo-2.svg) right bottom / min(100%, 1060px) auto no-repeat,
+    var(--night);
+  position: relative;
+}
+.expert h2 {
+  color: white;
+  margin-bottom: 20px;
+}
+.expert ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.expert li {
+  color: #fffc;
+  border-left: 3px solid var(--red);
+  padding: 4px 10px 12px 15px;
+  width: 255px;
+}
+.expert a {
+  color: var(--red);
+}
+.expert img {
+  width: 85%;
+  margin: 110px 0 -45px;
+  position: relative;
+  top: 50px;
+  z-index: 1;
+}
+.plans {
+  background: url(../images/backgrounds/D-background-opacity.svg) right top/auto 100% no-repeat;
+  padding: 109px 0 48px;
+  text-align: center;
+}
+.plans h2 {
+  color: black;
+}
+.plans__offers {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: flex-start;
+}
+.plan {
+  background: #fff;
+  text-align: left;
+  border: 1px solid #e6e6e6;
+  border-radius: 5px;
+  padding: 28px 15px;
+  font-size: 14px;
+  width: 100%;
+}
+.plan h3 {
+  font-size: 22px;
+  color: var(--red);
+  padding-bottom: 35px;
+  border-bottom: 2px solid #ddd;
+  margin-bottom: 44px;
+}
+.plan li {
+  background: url(../images/backgrounds/checkmark.svg) 0 2px no-repeat;
+  padding-left: 30px;
+  margin-bottom: 18px;
+  line-height: 1.2;
+}
+.plan a {
+  color: var(--red);
+  width: 100%;
+  height: 54px;
+  margin-top: 38px;
+}
+.plan--featured {
+  box-shadow: 0 4px 65px #050c331f;
+}
+.plan--featured a,
+.plan a:hover {
+  color: white;
+  background: var(--red);
+}
+.plan--featured a:hover {
+  background: #c43c25;
+}
+.plans p {
+  max-width: 480px;
+  margin: 40px auto 28px;
+  color: #828a9b;
+}
+.plans .wrap > a {
+  text-transform: uppercase;
+  text-decoration: underline;
+  font-size: 12px;
+  color: var(--ink);
+}
+.tasks {
+  padding: 43px 0 71px;
+}
+.tasks h2 {
+  max-width: 970px;
+  margin-bottom: 65px;
+}
+.tasks li {
+  width: 100%;
+  max-width: 220px;
+  margin: auto;
+}
+.tasks strong {
+  display: block;
+  font-size: 32px;
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+.tasks .symbol {
+  margin-bottom: 4px;
+}
+.team ul {
+  margin: 0;
+  row-gap: 26px;
+}
+.team h3 {
+  font-size: 16px;
+  margin: 17px 0 5px;
+}
+.team li {
+  font-size: 12px;
+}
+.team img {
+  width: 100%;
+  max-width: 280px;
+}
+.team a {
+  border-color: #ccc;
+  color: var(--ink);
+  margin: 31px auto 65px;
+  width: 158px;
+  height: 34px;
+}
+.cases {
+  padding: 0 10px;
+}
+.cases__list {
+  display: grid;
+  gap: 20px;
+}
+.case {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  overflow: hidden;
+  border-radius: 5px;
+}
+.case img {
+  width: 100%;
+  height: 135px;
+  object-fit: cover;
+}
+.case div {
+  padding: 28px 15px 20px;
+}
+.case h3 {
+  font-size: 14px;
+}
+.case small {
+  display: block;
+  opacity: 0.5;
+  margin-top: 6px;
+  font-size: 12px;
+}
+.case p {
+  margin-top: 20px;
+  font-size: 12px;
+}
+.case--overlay {
+  min-height: 240px;
+  background: black;
+  color: white;
+}
+.case--overlay img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+.case--overlay div {
+  position: relative;
+  background: linear-gradient(transparent, #0009);
+  padding-top: 80px;
+}
+.case--overlay h3 {
+  color: white;
+}
+.case:hover h3 {
+  text-decoration: underline;
+}
+@media (min-width: 650px) {
+  .support__cards li {
+    width: calc(50% - 2.5px);
+  }
+  .tasks li {
+    width: 33.33%;
+    max-width: none;
+  }
+  .team li {
+    width: 33.33%;
+  }
+  .plans__offers {
+    max-width: 500px;
+    margin: auto;
+  }
+  .expert li {
+    width: calc(50% - 15px);
+  }
+  .cases__list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .case:nth-child(2) {
+    grid-column: span 2;
+  }
+  .case {
+    min-height: 380px;
+  }
+  .case:not(.case--overlay) {
+    justify-content: start;
+  }
+  .case img {
+    height: 185px;
+  }
+  .case--overlay img {
+    height: 100%;
+  }
+  .case div {
+    padding: 30px 20px;
+  }
+}
+@media (min-width: 900px) {
+  .skills {
+    padding: 150px 0 195px;
+  }
+  .skills__items {
+    row-gap: 60px;
+  }
+  .skills__items li {
+    width: 25%;
+    padding-right: 7%;
+    font-size: 16px;
+  }
+  .symbol {
+    margin-left: -55px;
+  }
+  .support h2,
+  .team h2 {
+    margin-bottom: 74px;
+  }
+  .support__cards li {
+    width: calc(25% - 3.75px);
+    min-height: 292px;
+    padding-bottom: 40px;
+  }
+  .expert {
+    padding: 400px 0 180px;
+    background-size:
+      75% auto,
+      auto;
+    min-height: 980px;
+  }
+  .expert__text {
+    width: 49%;
+    margin-left: auto;
+  }
+  .expert h2 {
+    margin-bottom: 60px;
+  }
+  .expert img {
+    position: absolute;
+    top: auto;
+    bottom: -110px;
+    width: min(42%, 735px);
+    margin: 0;
+  }
+  .plans {
+    padding: 158px 0 25px;
+    background-size: 58% auto;
+  }
+  .plans__offers {
+    max-width: none;
+    flex-direction: row;
+    gap: 12px;
+    margin: 66px 0 95px;
+  }
+  .plan {
+    padding: 72px 29px 60px;
+    flex: 1;
+  }
+  .plan--featured {
+    margin-top: -28px;
+    flex: 1.1;
+    padding: 84px 32px 66px;
+    font-size: 15.4px;
+  }
+  .plan a {
+    margin-top: 58px;
+  }
+  .plans p {
+    margin-bottom: 20px;
+  }
+  .tasks {
+    padding: 173px 0 190px;
+  }
+  .tasks li {
+    font-size: 16px;
+    padding-right: 12%;
+  }
+  .team ul {
+    row-gap: 65px;
+  }
+  .team li {
+    padding: 0 50px;
+    font-size: 16px;
+  }
+  .team a {
+    margin: 92px auto 64px;
+    width: 248px;
+    height: 60px;
+  }
+  .cases {
+    padding: 0 10px;
+  }
+  .case {
+    min-height: 475px;
+  }
+  .case div {
+    padding: 60px 40px 40px;
+  }
+  .case h3 {
+    font-size: 18px;
+    max-width: 350px;
+  }
+  .case p {
+    font-size: 14px;
+  }
+  .case:last-child img {
+    height: 195px;
+  }
+}
+@media (min-width: 900px) and (max-width: 1250px) {
+  .symbol {
+    margin-left: 0;
+  }
+  .skills__items li {
+    padding-right: 25px;
+  }
+  .tasks li {
+    padding-right: 8%;
+  }
+  .team li {
+    padding: 0 22px;
+  }
+}
+
+@media (min-width: 900px) and (max-width: 999px) {
+  .support__cards li {
+    padding-inline: 16px;
+  }
+}
